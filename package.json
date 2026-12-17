@@ -4,9 +4,9 @@
   "description": "ЛР8 NodeBase",
   "main": "index.js",
   "scripts": {
-    "build": "dotenv -e .env.production -- node index.js",
-    "start": "dotenv -e .env.development -- nodemon index.js",
-    "deploy": "dotenv -e .env.domain -- node index.js"
+    "build": "dotenv-cli -e .env.production -- node index.js",
+    "start": "dotenv-cli -e .env.development -- nodemon index.js",
+    "deploy": "dotenv-cli -e .env.domain -- node index.js"
   },
   "keywords": [],
   "author": "Лиханов Тимур",
